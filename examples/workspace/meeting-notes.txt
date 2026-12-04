@@ -1,0 +1,7 @@
+Meeting Date: 2026-12-01
+Owner: Lin Wei (lin.wei@example.com)
+Budget Cap: $8,500
+Portal: https://intranet.example.com/q1-plan
+
+TODO: Send updated API onboarding guide to new partners.
+ACTION: Schedule security audit before 2026-12-20.

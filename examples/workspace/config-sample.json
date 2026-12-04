@@ -1,0 +1,9 @@
+{
+  "service": "claw-ops-demo",
+  "environment": "local",
+  "features": {
+    "offlineMode": true,
+    "auditTrail": true,
+    "maxSteps": 10
+  }
+}

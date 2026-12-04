@@ -1,0 +1,4 @@
+id,company,plan,mrr,status
+C-101,Acme Robotics,Enterprise,2400,active
+C-102,Northwind Labs,Pro,690,active
+C-103,Boreal Logistics,Starter,190,trial

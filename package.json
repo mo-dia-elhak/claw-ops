@@ -1,0 +1,45 @@
+{
+  "name": "claw-ops",
+  "version": "1.0.0",
+  "description": "Privacy-first, zero-dependency Local AI Agent & Task Assistant with Web UI, CLI, BYOK LLM support, and offline tool-mode.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "claw-ops": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test dist/test/*.test.js",
+    "start": "node dist/src/cli.js",
+    "ui": "node dist/src/cli.js ui",
+    "clean": "node -e \"import('node:fs/promises').then(fs => fs.rm('dist', { recursive: true, force: true }))\""
+  },
+  "keywords": [
+    "ai-agent",
+    "local-ai",
+    "cli",
+    "deepseek",
+    "qwen",
+    "ollama",
+    "openai",
+    "typescript",
+    "tool-calling",
+    "task-assistant"
+  ],
+  "author": "Mohammed Dia Elhak <dia.elhak@engineer.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mo-dia-elhak/claw-ops.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
